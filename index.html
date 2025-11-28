@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Portal</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h1 class="title">✨ Upcoming Events ✨</h1>
+
+  <div class="grid">
+
+    <div class="card" onclick="openModal(
+      'Tech Summit 2025', 
+      '18 Dec 2025', 
+      'A major conference that brings together AI, cloud, cybersecurity, and emerging technologies.',
+      'https://picsum.photos/500/300?random=1'
+    )">
+      <img src="https://picsum.photos/500/300?random=1" class="card-img">
+      <h3>Tech Summit 2025</h3>
+      <p>18 Dec 2025</p>
+    </div>
+
+    <div class="card" onclick="openModal(
+      'Cultural Fest 2025', 
+      '21 Dec 2025', 
+      'An energetic event full of music, food stalls, dance competitions, and colorful celebrations!',
+      'https://picsum.photos/500/300?random=2'
+    )">
+      <img src="https://picsum.photos/500/300?random=2" class="card-img">
+      <h3>Cultural Fest 2025</h3>
+      <p>21 Dec 2025</p>
+    </div>
+
+    <div class="card" onclick="openModal(
+      'Hack Night', 
+      '30 Dec 2025', 
+      'An overnight hackathon for students to build creative and innovative tech solutions.',
+      'https://picsum.photos/500/300?random=3'
+    )">
+      <img src="https://picsum.photos/500/300?random=3" class="card-img">
+      <h3>Hack Night</h3>
+      <p>30 Dec 2025</p>
+    </div>
+
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="backdropClose(event)">
+    <div class="modal">
+      <img id="modalImg" class="modal-img">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDate"></p>
+      <p id="modalDesc"></p>
+
+      <button class="close-btn" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
